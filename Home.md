@@ -1,0 +1,2 @@
+Welcome to the LIONirs wiki!
+Here you can find a quick tutorial on how to [set up](https://docs.google.com/presentation/d/1kWCITPu62xIepZABLoQmXD_V_u11wpBs/edit?usp=sharing&ouid=106381737618325688521&rtpof=true&sd=true).
