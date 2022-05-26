@@ -24,3 +24,8 @@ A [tutorial](https://drive.google.com/drive/folders/1TLh-hNeSdCaDT-CVMl_m41S6NXC
 A [tutorial](https://drive.google.com/drive/folders/1Vl3ee_FXCp8CxReubUBbAfzbEqGBHa7H?usp=sharing) shows how to create an automated batch pipeline. 
 
 Some additional [examples](https://drive.google.com/drive/folders/1GVFAR2u0jAogV92Djtw4iTzDS7jchaZr?usp=sharing).
+
+
+Here some additional short tutorial on specific topics. 
+How to:
+[Plot a connectivity cluster as in a topography ?](https://docs.google.com/presentation/d/12pmiQNDAJsPqe_CgDdJaBNeO_fhzb8yG/edit?usp=sharing&ouid=106381737618325688521&rtpof=true&sd=true)ouid=106381737618325688521&rtpof=true&sd=true
