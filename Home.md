@@ -28,10 +28,10 @@ Some additional [examples](https://drive.google.com/drive/folders/1GVFAR2u0jAogV
 
 # Here some additional short tutorial on specific topic questions. 
 
-HRF
+## HRF
 [How to create custom onset HRF.pptx](https://github.com/JulieTremblay3/LIONirs/files/8788887/How.to.create.custom.onset.HRF.pptx)
 
-Connectivity
+## Connectivity
 [How to plot a connectivity cluster as in a topography ?](https://docs.google.com/presentation/d/12pmiQNDAJsPqe_CgDdJaBNeO_fhzb8yG/edit?usp=sharing&ouid=106381737618325688521&rtpof=true&sd=true)
 
 
