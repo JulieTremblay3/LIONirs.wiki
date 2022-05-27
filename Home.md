@@ -1,6 +1,6 @@
 # Welcome to the LIONirs wiki! 
 
-To get and overview of the LIONirs toolbox please refer to paper: [Tremblay, J., Martínez-Montes, E., Hüsser, A., Caron-Desrochers, L., Lepage, C., Pouliot, P., Vannasing, P., Gallagher, A., 2022. LIONirs: flexible Matlab toolbox for fNIRS data analysis. J Neurosci Methods 370, 109487. https://doi.org/10.1016/j.jneumeth.2022.109487](https://pubmed.ncbi.nlm.nih.gov/35090901/)
+To get an overview of the LIONirs toolbox please refer to paper: [Tremblay, J., Martínez-Montes, E., Hüsser, A., Caron-Desrochers, L., Lepage, C., Pouliot, P., Vannasing, P., Gallagher, A., 2022. LIONirs: flexible Matlab toolbox for fNIRS data analysis. J Neurosci Methods 370, 109487. https://doi.org/10.1016/j.jneumeth.2022.109487](https://pubmed.ncbi.nlm.nih.gov/35090901/)
 
 Here you can find a quick tutorial on how to [set up](https://docs.google.com/presentation/d/1kWCITPu62xIepZABLoQmXD_V_u11wpBs/edit?usp=sharing&ouid=106381737618325688521&rtpof=true&sd=true).
 
@@ -28,6 +28,11 @@ Some additional [examples](https://drive.google.com/drive/folders/1GVFAR2u0jAogV
 
 # Here some additional short tutorial on specific topic questions. 
 
+HRF
+[How to create custom onset HRF.pptx](https://github.com/JulieTremblay3/LIONirs/files/8788887/How.to.create.custom.onset.HRF.pptx)
+
+Connectivity
 [How to plot a connectivity cluster as in a topography ?](https://docs.google.com/presentation/d/12pmiQNDAJsPqe_CgDdJaBNeO_fhzb8yG/edit?usp=sharing&ouid=106381737618325688521&rtpof=true&sd=true)
 
-[How to create custom HRF onset](https://docs.google.com/presentation/d/1yuWa78HY3kjopatMcLy-TTzyCfHsumrk/edit?usp=sharing&ouid=106381737618325688521&rtpof=true&sd=true)
+
+
