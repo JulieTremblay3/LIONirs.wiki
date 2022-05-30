@@ -32,7 +32,7 @@ Some additional [examples](https://drive.google.com/drive/folders/1GVFAR2u0jAogV
 [How to create custom onset HRF.pptx](https://docs.google.com/presentation/d/1yuWa78HY3kjopatMcLy-TTzyCfHsumrk/edit?usp=sharing&ouid=106381737618325688521&rtpof=true&sd=true)
 
 ## Connectivity
-[How to plot a connectivity cluster as in a topography ?](https://docs.google.com/presentation/d/12pmiQNDAJsPqe_CgDdJaBNeO_fhzb8yG/edit?usp=sharing&ouid=106381737618325688521&rtpof=true&sd=true)
+[How to plot a connectivity cluster as a topography ?](https://docs.google.com/presentation/d/12pmiQNDAJsPqe_CgDdJaBNeO_fhzb8yG/edit?usp=sharing&ouid=106381737618325688521&rtpof=true&sd=true)
 
 
 
