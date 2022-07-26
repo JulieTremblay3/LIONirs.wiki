@@ -41,5 +41,5 @@ Some additional [examples](https://drive.google.com/drive/folders/1GVFAR2u0jAogV
 [How to define connectogram color for specific region?](https://github.com/JulieTremblay3/LIONirs/files/9190767/How.to.define.connectogram.color.for.specific.region.pptx)
 
 ## Others
-[How to use target PCA to remove cardiac artifact without ECG ?](https://github.com/JulieTremblay3/LIONirs/files/9192044/How.to.use.target.PCA.to.remove.cardiac.artifact.without.ECG.pptx)
+[How to use target PCA to remove cardiac artifact in EEG without ECG ?](https://github.com/JulieTremblay3/LIONirs/files/9192044/How.to.use.target.PCA.to.remove.cardiac.artifact.without.ECG.pptx)
 
