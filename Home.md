@@ -35,6 +35,6 @@ Some additional [examples](https://drive.google.com/drive/folders/1GVFAR2u0jAogV
 
 ## Connectivity
 [How to plot a connectivity cluster as a topography in DisplayGUI?](https://docs.google.com/presentation/d/12pmiQNDAJsPqe_CgDdJaBNeO_fhzb8yG/edit?usp=sharing&ouid=106381737618325688521&rtpof=true&sd=true)
-
-
+[How to adjust the threshold to display only a percentage of the strongest link. ](https://github.com/JulieTremblay3/LIONirs/files/9190756/How.to.adjust.threshold.to.display.only.the.pptx)
+[How to define connectogram color for specific region.](https://github.com/JulieTremblay3/LIONirs/files/9190767/How.to.define.connectogram.color.for.specific.region.pptx)
 
