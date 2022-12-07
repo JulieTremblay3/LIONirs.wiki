@@ -42,6 +42,5 @@ Some additional [examples](https://drive.google.com/drive/folders/1GVFAR2u0jAogV
 
 ## Others
 [How to use target PCA to remove cardiac artifact in EEG without ECG ?](https://github.com/JulieTremblay3/LIONirs/files/9192044/How.to.use.target.PCA.to.remove.cardiac.artifact.without.ECG.pptx)
-[How to use target PCA to remove blink artifact in EEG ?]
 [How to use target PCA to remove blink artifact.pptx](https://github.com/JulieTremblay3/LIONirs/files/10179173/How.to.use.target.PCA.to.remove.blink.artifact.pptx)
 
