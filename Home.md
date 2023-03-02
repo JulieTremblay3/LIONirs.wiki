@@ -31,6 +31,12 @@ Some additional [examples](https://drive.google.com/drive/folders/1GVFAR2u0jAogV
 [Update using github desktop.](https://github.com/JulieTremblay3/LIONirs/files/8879866/UpdateLIONirs.using.GITHUB.desktop.pptx)
 
 ## HRF
+
+[How to do a grand average or average times courses from several data set.pptx](https://github.com/JulieTremblay3/LIONirs/files/10873964/How.to.do.a.grand.average.or.average.times.courses.from.severals.data.set.pptx)
+[GrandAverageSpeech.zip](https://github.com/JulieTremblay3/LIONirs/files/10873976/GrandAverageSpeech.zip)
+
+
+
 [How to create custom onset to model HRF.pptx](https://docs.google.com/presentation/d/1yuWa78HY3kjopatMcLy-TTzyCfHsumrk/edit?usp=sharing&ouid=106381737618325688521&rtpof=true&sd=true)
 
 ## Connectivity
