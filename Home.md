@@ -31,7 +31,9 @@ Some additional [examples](https://drive.google.com/drive/folders/1GVFAR2u0jAogV
 [Update using github desktop.](https://github.com/JulieTremblay3/LIONirs/files/8879866/UpdateLIONirs.using.GITHUB.desktop.pptx)
 ## MRI template segmented for 3DMTG
 
-Cap digitalize example [Uploading CapScout_Digitalise.zip…]
+Cap digitalize example 
+[CapScout_Digitalise.zip](https://github.com/JulieTremblay3/LIONirs/files/10922435/CapScout_Digitalise.zip)
+
 Template adult [Adult_MNItemplate.zip](https://github.com/JulieTremblay3/LIONirs/files/10922426/Adult_MNItemplate.zip)
 
 
