@@ -32,7 +32,8 @@ Some additional [examples](https://drive.google.com/drive/folders/1GVFAR2u0jAogV
 ## MRI template segmented for 3DMTG
 
 Cap digitalize example 
-[CapScout_Digitalise.zip](https://github.com/JulieTremblay3/LIONirs/files/10922435/CapScout_Digitalise.zip)
+[CapScout_Digitalize.zip](https://github.com/JulieTremblay3/LIONirs/files/10922450/CapScout_Digitalize.zip)
+
 
 Template adult [Adult_MNItemplate.zip](https://github.com/JulieTremblay3/LIONirs/files/10922426/Adult_MNItemplate.zip)
 
