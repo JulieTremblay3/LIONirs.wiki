@@ -35,11 +35,11 @@ Cap digitalize example
 [CapScout_Digitalize.zip](https://github.com/JulieTremblay3/LIONirs/files/10922450/CapScout_Digitalize.zip)
 
 
-Template adult [Adult_MNItemplate.zip](https://github.com/JulieTremblay3/LIONirs/files/10922426/Adult_MNItemplate.zip)
+MRI Template adult segmented [Adult_MNItemplate.zip](https://github.com/JulieTremblay3/LIONirs/files/10922426/Adult_MNItemplate.zip)
 
-Template 7-11 years [nihpd_asym_07.0-11.0_segmented3dMTG.zip](https://github.com/JulieTremblay3/LIONirs/files/10924392/nihpd_asym_07.0-11.0_segmented3dMTG.zip)
+MRI Template 7-11 years segmented [nihpd_asym_07.0-11.0_segmented3dMTG.zip](https://github.com/JulieTremblay3/LIONirs/files/10924392/nihpd_asym_07.0-11.0_segmented3dMTG.zip)
 
-Template 4.5-8.5 years
+MRI Template 4.5-8.5 years segmented
 [nihpd_asym_04.5-08.5_segmented3dMTG.zip](https://github.com/JulieTremblay3/LIONirs/files/10924397/nihpd_asym_04.5-08.5_segmented3dMTG.zip)
 
 
