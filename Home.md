@@ -39,12 +39,12 @@ MRI Template adult segmented [Adult_MNItemplate.zip](https://github.com/JulieTre
 
 MRI Template 33 to 44 months segmented
 [nihpd_asym_33-44m_segmented3dMTG.zip](https://github.com/JulieTremblay3/LIONirs/files/10924535/nihpd_asym_33-44m_segmented3dMTG.zip)
-More info from the template see https://nist.mni.mcgill.ca/infant-atlases-0-4-5-years/ 
+see https://nist.mni.mcgill.ca/infant-atlases-0-4-5-years/ 
 
-MRI Template 7-11 years segmented [nihpd_asym_07.0-11.0_segmented3dMTG.zip](https://github.com/JulieTremblay3/LIONirs/files/10924392/nihpd_asym_07.0-11.0_segmented3dMTG.zip)
+MRI Template 7-11 years segmented [nihpd_asym_07.0-11.0_segmented3dMTG.zip](https://github.com/JulieTremblay3/LIONirs/files/10924392/nihpd_asym_07.0-11.0_segmented3dMTG.zip) see https://nist.mni.mcgill.ca/pediatric-atlases-4-5-18-5y/
 
 MRI Template 4.5-8.5 years segmented
-[nihpd_asym_04.5-08.5_segmented3dMTG.zip](https://github.com/JulieTremblay3/LIONirs/files/10924397/nihpd_asym_04.5-08.5_segmented3dMTG.zip)
+[nihpd_asym_04.5-08.5_segmented3dMTG.zip](https://github.com/JulieTremblay3/LIONirs/files/10924397/nihpd_asym_04.5-08.5_segmented3dMTG.zip) see https://nist.mni.mcgill.ca/pediatric-atlases-4-5-18-5y/
 
 
 ## HRF
