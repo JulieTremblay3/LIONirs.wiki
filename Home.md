@@ -38,7 +38,7 @@ Cap digitalize example
 MRI Template adult segmented [Adult_MNItemplate.zip](https://github.com/JulieTremblay3/LIONirs/files/10922426/Adult_MNItemplate.zip)
 
 MRI Template 33 to 44 months segmented
-[nihpd_asym_33-44m_segmented3dMTG.zip](https://github.com/JulieTremblay3/LIONirs/files/11031425/nihpd_asym_33-44m_segmented3dMTG.zip)see https://nist.mni.mcgill.ca/infant-atlases-0-4-5-years/ 
+[nihpd_asym_33-44m_segmented3dMTG.zip](https://github.com/JulieTremblay3/LIONirs/files/11031425/nihpd_asym_33-44m_segmented3dMTG.zip) see https://nist.mni.mcgill.ca/infant-atlases-0-4-5-years/ 
 
 MRI Template 7-11 years segmented [nihpd_asym_07.0-11.0_segmented3dMTG.zip](https://github.com/JulieTremblay3/LIONirs/files/10924392/nihpd_asym_07.0-11.0_segmented3dMTG.zip) see https://nist.mni.mcgill.ca/pediatric-atlases-4-5-18-5y/
 
