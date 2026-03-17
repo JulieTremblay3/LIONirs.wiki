@@ -8,7 +8,7 @@ Development is currently done under Matlab versions 2018b under windows so these
 
 Refer to the main [documentation](https://drive.google.com/file/d/1yj86FlxmSt-NE_ngpEg9LSGlNkyb_sRy/view?usp=sharing) for a more detailed description of the different functions. 
 
-A [tutorial](https://drive.google.com/drive/folders/1uKvqUuVujiCpgYOE7u6KNcdSoEdbEN7m?usp=sharing) shows how to read .nirs or .snirf format. LIONirs use the fonction develop in homer3 to support .snirf read and write. Please download the last version of [Homer3](https://github.com/BUNPC/Homer3/commits/master/) if you use this features. 
+A [tutorial](https://drive.google.com/drive/folders/1uKvqUuVujiCpgYOE7u6KNcdSoEdbEN7m?usp=sharing) shows how to read .nirs or .snirf format. LIONirs needs the function developed in Homer3 to write and read .snirf format. To use .snirf format, please download the latest version of [Homer3](https://github.com/BUNPC/Homer3/commits/master/) to use the snirf class definition.  
 
 A [tutorial ](https://drive.google.com/drive/folders/1f2NTUQe_3L7UILX1nB_udw9wCk2gwHVD?usp=sharing) introduces 3dMTG project construction with a template MRI. 
 
