@@ -30,6 +30,8 @@ Some additional [examples](https://drive.google.com/drive/folders/1GVFAR2u0jAogV
 
 [How to update the toolbox using github desktop ? ](https://github.com/JulieTremblay3/LIONirs/files/8879866/UpdateLIONirs.using.GITHUB.desktop.pptx)
 
+[How To create ROI definition (.zone) ?](https://github.com/user-attachments/files/26637377/How.To.Create.ROI.definition.zone.pptx)
+
 [How to average many subjects at the channel level ? ](https://github.com/user-attachments/files/26636205/How.to.average.many.subjects.pptx)
 
 
