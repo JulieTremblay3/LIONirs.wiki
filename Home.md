@@ -29,7 +29,7 @@ Some additional [examples](https://drive.google.com/drive/folders/1GVFAR2u0jAogV
 # Here some additional short tutorials on specific questions. 
 
 [Update using github desktop.](https://github.com/JulieTremblay3/LIONirs/files/8879866/UpdateLIONirs.using.GITHUB.desktop.pptx)
-[How to average many subjects.pptx](https://github.com/user-attachments/files/26636205/How.to.average.many.subjects.pptx)
+[How to average many subjects channel level](https://github.com/user-attachments/files/26636205/How.to.average.many.subjects.pptx)
 
 
 ## MRI template segmented for 3DMTG
