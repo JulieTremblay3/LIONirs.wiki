@@ -74,3 +74,5 @@ MRI Template 4.5-8.5 years segmented
 [How to use target PCA to remove blink artifact in EEG ?](https://github.com/JulieTremblay3/LIONirs/files/10179173/How.to.use.target.PCA.to.remove.blink.artifact.pptx)
 
 [How to add a new function in the menu ?](https://github.com/JulieTremblay3/LIONirs/files/12291430/HowToAddANewFunction_LIONirs.pptx)
+
+[How to create connection and index file for Neuronic 3D viewer ?](https://github.com/user-attachments/files/26907789/How.to.create.index.and.connection.file.for.neuronic.3d.viewer.pptx)
