@@ -22,6 +22,9 @@ read data and convert them in hemodynamic concentration HbO, HbR. Perform data a
 A [tutorial](https://drive.google.com/drive/folders/1TLh-hNeSdCaDT-CVMl_m41S6NXCD0yNO?usp=sharing) explores resting-state coherence. 
 
 A [tutorial](https://drive.google.com/drive/folders/1Vl3ee_FXCp8CxReubUBbAfzbEqGBHa7H?usp=sharing) shows how to create an automated batch pipeline. 
+These external tutorials about how to use the SPM batch editor could also be usefull:  
+https://en.wikibooks.org/wiki/SPM/Batch
+https://andysbrainbook.readthedocs.io/en/stable/SPM/SPM_Short_Course/SPM_06_Scripting.html
 
 Some additional [examples](https://drive.google.com/drive/folders/1GVFAR2u0jAogV92Djtw4iTzDS7jchaZr?usp=sharing).
 
