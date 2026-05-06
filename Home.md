@@ -4,7 +4,7 @@ To get an overview of the LIONirs toolbox please refer to paper: [Tremblay, J., 
 
 Here you can find a quick tutorial on how to [set up](https://docs.google.com/presentation/d/1kWCITPu62xIepZABLoQmXD_V_u11wpBs/edit?usp=sharing&ouid=106381737618325688521&rtpof=true&sd=true).
 
-Development is currently done under Matlab versions 2018b under windows so these are more likely to be compatible with other Matlab versions from 2014 to 2024. Matlab 2025 is not supported yet due to major change in the interface. However, we try to support compatibility as much as possible. If an error occurs with your installation, please post the issue.
+Development is currently done under windows, it is compatible with Matlab versions from 2014 to 2024. Matlab 2025 is not supported yet due to major change in the interface. However, we try to support compatibility as much as possible. If an error occurs with your installation, please post the issue.
 
 Refer to the main [documentation](https://drive.google.com/file/d/1yj86FlxmSt-NE_ngpEg9LSGlNkyb_sRy/view?usp=sharing) for a more detailed description of the different functions. 
 
