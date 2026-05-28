@@ -2,6 +2,8 @@
 
 To get an overview of the LIONirs toolbox please refer to paper: [Tremblay, J., Martínez-Montes, E., Hüsser, A., Caron-Desrochers, L., Lepage, C., Pouliot, P., Vannasing, P., Gallagher, A., 2022. LIONirs: flexible Matlab toolbox for fNIRS data analysis. J Neurosci Methods 370, 109487. https://doi.org/10.1016/j.jneumeth.2022.109487](https://pubmed.ncbi.nlm.nih.gov/35090901/)
 
+[Hands on sessions NIRx workshop Montréal, 2026](https://drive.google.com/drive/folders/1pjAOIDghhh6xL9eQ4aVL-suu1IiHzeF_?usp=sharing)
+
 Here you can find a quick tutorial on how to [set up](https://docs.google.com/presentation/d/1kWCITPu62xIepZABLoQmXD_V_u11wpBs/edit?usp=sharing&ouid=106381737618325688521&rtpof=true&sd=true).
 
 Development is currently done under windows, it is compatible with Matlab versions from 2014 to 2024. Matlab 2025 is not supported yet due to major change in the interface. However, we try to support compatibility as much as possible. If an error occurs with your installation, please post the issue.
